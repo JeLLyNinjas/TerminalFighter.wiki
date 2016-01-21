@@ -1,0 +1,1 @@
+The theme of the game will be similar to the space game by Casual Collective although the gameplay will be very different. The player will only see a radar so the graphics will be very simple. Much of the view will be the player’s "terminal". Think basic shapes on a radar. Square is the main character, triangles are enemies, circles are projectiles.
