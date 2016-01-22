@@ -10,3 +10,17 @@ Weapons are projectile based, meaning that just because the player has correctly
 . It gives the player room to think about how they are going to use their weapons because it could have ramifications beyond their intentions (of which we will aim that they can plan for).
 
 Here is a short list of weapons that we could have, we will pick cool futuristic names later:
+
+[cols="3,7,3"]
+|===
+|Weapons |Descriptions |Difficulties of Words
+
+|Rifle
+|Upon selecting the weapon, enemies will have a target tag attached to them. Upon typing a target tag and pressing enter, a high speed projectile will be shot directly at the enemy.
+|Medium
+
+|Homing Missiles
+|Once selected, enemies will have a target tag attached to them. You can type up to 5 target tags (space separated) and press enter, for every correct target tag entered, a medium speed projectile will lock onto a target and shoot at it
+|Medium
+
+
