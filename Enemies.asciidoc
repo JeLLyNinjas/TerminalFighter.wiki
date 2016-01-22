@@ -1,1 +1,21 @@
 Enemies will have the same health system as the player but only difficult enemies will have shield. They also have various attack strategies and move at different speeds.
+
+[cols="3,7,3"]
+|===
+|Enemies |Descriptions |Ideal Weapon(‘s) against them
+
+|Basic Grunt
+|Moves slowly, when in range will also use a rifle type weapon, which does low damage. One will not do any lasting damage to the player, but many will quickly whittle down the player’s HP.
+|Rifle
+
+|Missile Grunt
+|Moves slowly, will shoot long range missiles which do medium damage.
+|Rifle
+
+|Anti-Missile Grunt
+|Moves slowly, its only purpose is to shoot down missiles with an Anti-Missile System.
+|Rifle?
+
+|Fast Grunt
+|Fast moving, cannot be targeted by rifle unless very close range. Shoots a rifle type weapon.
+|Homing missiles
