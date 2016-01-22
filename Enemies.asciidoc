@@ -1,0 +1,1 @@
+Enemies will have the same health system as the player but only difficult enemies will have shield. They also have various attack strategies and move at different speeds.
