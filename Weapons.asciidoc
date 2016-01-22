@@ -23,4 +23,14 @@ Here is a short list of weapons that we could have, we will pick cool futuristic
 |Once selected, enemies will have a target tag attached to them. You can type up to 5 target tags (space separated) and press enter, for every correct target tag entered, a medium speed projectile will lock onto a target and shoot at it
 |Medium
 
+|Anti-Missile System
+|Once selected, missiles on the radar will have a target tag attached to them. Upon typing a target tag and pressing space, an extremely high speed laser will be shot directly at the missile and destroy it. This weapon cannot be targeted at enemies
+|Very easy
+
+
+|Laser
+|Once selected, enemies will have a target tag attached to them. Upon typing a target tag and pressing enter, an instantaneous laser (diminishing range?) will be created in a line from the player to the enemy and extending beyond it
+|Hard
+
+
 
